@@ -1,0 +1,9 @@
+{
+  "name": "Disaster360",
+  "short_name": "Disaster360",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f2f57",
+  "icons": []
+}
